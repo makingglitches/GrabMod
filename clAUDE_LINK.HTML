@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repository Link Extractor</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2d3748;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        
+        .upload-area {
+            border: 3px dashed #cbd5e0;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .upload-area:hover {
+            border-color: #667eea;
+            background: #f7fafc;
+        }
+        
+        .upload-area.dragover {
+            border-color: #667eea;
+            background: #ebf4ff;
+        }
+        
+        input[type="file"] {
+            display: none;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            margin: 5px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .results {
+            margin-top: 30px;
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+        }
+        
+        .result-item {
+            padding: 15px;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .result-item:last-child {
+            border-bottom: none;
+        }
+        
+        .result-item.found {
+            background: #f0fff4;
+            border-left: 4px solid #48bb78;
+        }
+        
+        .result-item.not-found {
+            background: #fff5f5;
+            border-left: 4px solid #f56565;
+        }
+        
+        .package-name {
+            font-weight: bold;
+            color: #2d3748;
+        }
+        
+        .confidence {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .confidence.high {
+            background: #c6f6d5;
+            color: #22543d;
+        }
+        
+        .confidence.medium {
+            background: #fef5e7;
+            color: #744210;
+        }
+        
+        .confidence.low {
+            background: #fed7d7;
+            color: #742a2a;
+        }
+        
+        .method {
+            font-size: 12px;
+            color: #718096;
+            font-style: italic;
+        }
+        
+        .repo-link {
+            color: #667eea;
+            text-decoration: none;
+            font-family: monospace;
+        }
+        
+        .repo-link:hover {
+            text-decoration: underline;
+        }
+        
+        .status {
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .status.processing {
+            background: #ebf4ff;
+            color: #2b6cb0;
+        }
+        
+        .status.complete {
+            background: #f0fff4;
+            color: #22543d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Repository Link Extractor</h1>
+        
+        <div class="upload-area" id="uploadArea">
+            <p>📁 Drop your repos.json file here or click to select</p>
+            <input type="file" id="fileInput" accept=".json">
+        </div>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <button class="btn" id="processBtn" disabled>🚀 Start Extraction</button>
+            <button class="btn" id="pauseBtn" disabled>⏸️ Pause</button>        
+            <button class="btn" id="downloadBtn" disabled>💾 Download Updated JSON</button>
+        </div>
+        
+        <div class="progress-bar" style="display: none;" id="progressContainer">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="stats" id="stats" style="display: none;">
+            <div class="stat-card">
+                <div class="stat-number" id="totalCount">0</div>
+                <div>Total Packages</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="processedCount">0</div>
+                <div>Processed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="foundCount">0</div>
+                <div>Found</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="notFoundCount">0</div>
+                <div>Not Found</div>
+            </div>
+        </div>
+        
+        <div id="statusMsg"></div>
+        
+        <div class="results" id="results" style="display: none;"></div>
+    </div>
+
+    <script>
+        let jsonData = null;
+        let processedData = null;
+        let isProcessing = false;
+        let isPaused = false;
+        
+        // Known repository mappings for popular packages
+        const knownRepos = {
+            'pycodestyle': 'https://github.com/PyCQA/pycodestyle',
+            'babel': 'https://github.com/python-babel/babel',
+            'ipython-genutils': 'https://github.com/ipython/ipython_genutils',
+            'greenlet': 'https://github.com/python-greenlet/greenlet',
+            'SQLAlchemy': 'https://github.com/sqlalchemy/sqlalchemy',
+            'rfc3986': 'https://github.com/python-hyper/rfc3986',
+            'psycopg2-binary': 'https://github.com/psycopg/psycopg2',
+            'requests-toolbelt': 'https://github.com/requests/toolbelt',
+            'Beaker': 'https://github.com/bbangert/beaker',
+            'cffi': 'https://github.com/python-cffi/cffi',
+            'Cython': 'https://github.com/cython/cython',
+            'dbus-python': 'https://gitlab.freedesktop.org/dbus/dbus-python',
+            'debugpy': 'https://github.com/microsoft/debugpy',
+            'koji': 'https://pagure.io/koji',
+            'lxml': 'https://github.com/lxml/lxml',
+            'Mako': 'https://github.com/sqlalchemy/mako',
+            'numba': 'https://github.com/numba/numba',
+            'OWSLib': 'https://github.com/geopython/OWSLib',
+            'protobuf': 'https://github.com/protocolbuffers/protobuf',
+            'pycurl': 'https://github.com/pycurl/pycurl',
+            'pykickstart': 'https://github.com/pykickstart/pykickstart',
+            'pyOpenSSL': 'https://github.com/pyca/pyopenssl',
+            'PyQt5-Qt5': 'https://github.com/PyQt5/PyQt5',
+            'PyQt6-Qt6': 'https://github.com/PyQt6/PyQt6',
+            'PyQt6-WebEngine-Qt6': 'https://github.com/PyQt6/PyQtWebEngine',
+            'pyxdg': 'https://github.com/takluyver/pyxdg',
+            'PyYAML': 'https://github.com/yaml/pyyaml',
+            'ruamel.yaml': 'https://sourceforge.net/projects/ruamel-yaml',
+            'ruff': 'https://github.com/astral-sh/ruff',
+            'sympy': 'https://github.com/sympy/sympy',
+            'nvidia-cusparselt-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'nvidia-nvtx-cu12': 'https://github.com/NVIDIA/NVTX',
+            'nvidia-nvjitlink-cu12': 'https://github.com/NVIDIA/nvjitlink',
+            'nvidia-nccl-cu12': 'https://github.com/NVIDIA/nccl',
+            'nvidia-curand-cu12': 'https://github.com/NVIDIA/curand',
+            'nvidia-cufile-cu12': 'https://github.com/NVIDIA/cufile',
+            'nvidia-cuda-runtime-cu12': 'https://github.com/NVIDIA/cuda-samples',
+            'nvidia-cuda-nvrtc-cu12': 'https://github.com/NVIDIA/cuda-samples',
+            'nvidia-cuda-cupti-cu12': 'https://github.com/NVIDIA/cuda-samples',
+            'nvidia-cublas-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'nvidia-cusparse-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'nvidia-cufft-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'nvidia-cudnn-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'nvidia-cusolver-cu12': 'https://github.com/NVIDIA/CUDALibrarySamples',
+            'torch': 'https://github.com/pytorch/pytorch',
+            'tornado': 'https://github.com/tornadoweb/tornado',
+            'uv': 'https://github.com/astral-sh/uv',
+            'reportlab': 'https://github.com/MrBitBucket/reportlab-mirror',
+            'geomag': 'https://github.com/cmweiss/geomag',
+            'PyGObject': 'https://gitlab.gnome.org/GNOME/pygobject',
+            'ruamel.yaml.clib': 'https://sourceforge.net/projects/ruamel-yaml-clib',
+            'Brlapi': 'https://github.com/brltty/brltty',
+            'html5-parser': 'https://github.com/kovidgoyal/html5-parser',
+            'perf': 'https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git',
+            'psycopg2': 'https://github.com/psycopg/psycopg2',
+            'gpg': 'https://github.com/gpg/gpgme',
+            'pwquality': 'https://github.com/libpwquality/libpwquality',
+            'GDAL': 'https://github.com/OSGeo/gdal',
+            'CCColUtils': 'https://pagure.io/cccolutils',
+            'pycrypto': 'https://github.com/dlitz/pycrypto',
+            'SciPy': 'https://github.com/scipy/scipy',
+            'QScintilla': 'https://github.com/QScintilla/QScintilla',
+            'rpm': 'https://github.com/rpm-software-management/rpm',
+            'PyQtWebEngine': 'https://github.com/PyQt5/PyQtWebEngine',
+            'mercurial': 'https://www.mercurial-scm.org/repo/hg',
+            'pyenchant': 'https://github.com/pyenchant/pyenchant',
+            'fedora-third-party': 'https://pagure.io/fedora-third-party',
+            'python-linux-procfs': 'https://git.kernel.org/pub/scm/libs/python/python-linux-procfs/python-linux-procfs.git',
+            'construct': 'https://github.com/construct/construct',
+            'olefile': 'https://github.com/decalage2/olefile',
+            'ply': 'https://github.com/dabeaz/ply',
+            'python-augeas': 'https://github.com/hercules-team/python-augeas',
+            'pexpect': 'https://github.com/pexpect/pexpect',
+            'urllib3': 'https://github.com/urllib3/urllib3',
+            'sgmllib3k': 'https://github.com/hsoft/sgmllib3k',
+            'Paste': 'https://github.com/cdent/paste',
+            'urwid': 'https://github.com/urwid/urwid',
+            'openshot-qt': 'https://github.com/OpenShot/openshot-qt',
+            'rednotebook': 'https://github.com/jendrikseipp/rednotebook',
+            'urlgrabber': 'https://github.com/rpm-software-management/urlgrabber',
+            'fedora-review': 'https://pagure.io/FedoraReview',
+            'fedrq': 'https://git.sr.ht/~gotmax23/fedrq',
+            'pytz': 'https://github.com/stub42/pytz',
+            'bodhi-client': 'https://github.com/fedora-infra/bodhi',
+            'meson': 'https://github.com/mesonbuild/meson',
+            'osc': 'https://github.com/openSUSE/osc',
+            'requests': 'https://github.com/psf/requests',
+            'nftables': 'https://git.netfilter.org/nftables',
+            'geographiclib': 'https://github.com/geographiclib/geographiclib-python'
+        };
+        
+        // File handling
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const processBtn = document.getElementById('processBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        
+        uploadArea.addEventListener('click', () => fileInput.click());
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                handleFile(files[0]);
+            }
+        });
+        
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                handleFile(e.target.files[0]);
+            }
+        });
+        
+        function handleFile(file) {
+            if (!file.name.endsWith('.json')) {
+                alert('Please select a JSON file');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    jsonData = JSON.parse(e.target.result);
+                    processedData = JSON.parse(JSON.stringify(jsonData)); // Deep clone
+                    processBtn.disabled = false;
+                    uploadArea.innerHTML = `<p>✅ ${file.name} loaded successfully!</p>`;
+                    showStats();
+                } catch (error) {
+                    alert('Error parsing JSON file: ' + error.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+        
+        function showStats() {
+            const nullGitCount = Object.values(jsonData).filter(pkg => pkg.module_git === null).length;
+            document.getElementById('totalCount').textContent = nullGitCount;
+            document.getElementById('stats').style.display = 'grid';
+        }
+        
+        function updateProgress(processed, total) {
+            const percentage = (processed / total) * 100;
+            document.getElementById('progressFill').style.width = percentage + '%';
+            document.getElementById('processedCount').textContent = processed;
+        }
+        
+        function analyzeUrl(homepage) {
+            // Direct repository detection
+            const repoPatterns = [
+                /github\.com\/[^\/]+\/[^\/]+/,
+                /gitlab\.com\/[^\/]+\/[^\/]+/,
+                /bitbucket\.org\/[^\/]+\/[^\/]+/,
+                /sourceforge\.net\/projects\/[^\/]+/,
+                /pagure\.io\/[^\/]+/,
+                /git\.sr\.ht\/[^\/]+\/[^\/]+/,
+                /gitlab\.freedesktop\.org\/[^\/]+\/[^\/]+/
+            ];
+            
+            for (const pattern of repoPatterns) {
+                const match = homepage.match(pattern);
+                if (match) {
+                    return {
+                        url: homepage.startsWith('http') ? homepage : 'https://' + homepage,
+                        confidence: 'high',
+                        method: 'Direct repository URL',
+                        isGit: true
+                    };
+                }
+            }
+            
+            // ReadTheDocs pattern
+            if (homepage.includes('readthedocs.io') || homepage.includes('readthedocs.org')) {
+                const projectName = homepage.match(/https?:\/\/([^.]+)\.readthedocs/)?.[1];
+                if (projectName) {
+                    return {
+                        url: `https://github.com/${projectName}/${projectName}`,
+                        confidence: 'medium',
+                        method: 'ReadTheDocs inference',
+                        isGit: true
+                    };
+                }
+            }
+            
+            // PyPI inference
+            if (homepage.includes('pypi.org') || homepage.includes('pypi.python.org')) {
+                const projectName = homepage.match(/\/project\/([^\/]+)/)?.[1] || 
+                                 homepage.match(/pypi\/([^\/]+)/)?.[1];
+                if (projectName) {
+                    return {
+                        url: `https://github.com/pypi/${projectName}`,
+                        confidence: 'low',
+                        method: 'PyPI inference',
+                        isGit: true
+                    };
+                }
+            }
+            
+            return null;
+        }
+        
+        function findRepository(packageName, packageData) {
+            // Check known repositories first
+            if (knownRepos[packageName]) {
+                return {
+                    url: knownRepos[packageName],
+                    confidence: 'high',
+                    method: 'Known package database',
+                    isGit: true
+                };
+            }
+            
+            // Analyze homepage URL
+            if (packageData.module_home) {
+                const result = analyzeUrl(packageData.module_home);
+                if (result) {
+                    return result;
+                }
+            }
+            
+            // Common naming patterns
+            const commonRepos = [
+                `https://github.com/${packageName}/${packageName}`,
+                `https://github.com/python-${packageName}/${packageName}`,
+                `https://github.com/${packageName}/python-${packageName}`,
+                `https://github.com/py${packageName}/py${packageName}`
+            ];
+            
+            // Return the most likely one
+            return {
+                url: commonRepos[0],
+                confidence: 'low',
+                method: 'Common naming pattern',
+                isGit: true
+            };
+        }
+        
+        async function processPackages() {
+            isProcessing = true;
+            isPaused = false;
+            processBtn.disabled = true;
+            pauseBtn.disabled = false;
+            document.getElementById('progressContainer').style.display = 'block';
+            document.getElementById('results').style.display = 'block';
+            
+            const nullGitPackages = Object.entries(jsonData).filter(([name, data]) => data.module_git === null);
+            let processed = 0;
+            let found = 0;
+            let notFound = 0;
+            
+            const resultsContainer = document.getElementById('results');
+            resultsContainer.innerHTML = '';
+            
+            document.getElementById('statusMsg').innerHTML = '<div class="status processing">🔄 Processing packages...</div>';
+            
+            for (const [packageName, packageData] of nullGitPackages) {
+                if (isPaused) {
+                    document.getElementById('statusMsg').innerHTML = '<div class="status processing">⏸️ Processing paused...</div>';
+                    break;
+                }
+                
+                const result = findRepository(packageName, packageData);
+                
+                if (result) {
+                    processedData[packageName].module_git = result.url;
+                    processedData[packageName].git = result.isGit;
+                    found++;
+                    
+                    const resultDiv = document.createElement('div');
+                    resultDiv.className = 'result-item found';
+                    resultDiv.innerHTML = `
+                        <div>
+                            <div class="package-name">${packageName}</div>
+                            <div class="method">${result.method}</div>
+                            <a href="${result.url}" target="_blank" class="repo-link">${result.url}</a>
+                        </div>
+                        <span class="confidence ${result.confidence}">${result.confidence.toUpperCase()}</span>
+                    `;
+                    resultsContainer.appendChild(resultDiv);
+                } else {
+                    notFound++;
+                    const resultDiv = document.createElement('div');
+                    resultDiv.className = 'result-item not-found';
+                    resultDiv.innerHTML = `
+                        <div>
+                            <div class="package-name">${packageName}</div>
+                            <div class="method">No repository found</div>
+                        </div>
+                        <span class="confidence low">MANUAL</span>
+                    `;
+                    resultsContainer.appendChild(resultDiv);
+                }
+                
+                processed++;
+                updateProgress(processed, nullGitPackages.length);
+                document.getElementById('foundCount').textContent = found;
+                document.getElementById('notFoundCount').textContent = notFound;
+                
+                // Add small delay to prevent overwhelming
+                await new Promise(resolve => setTimeout(resolve, 50));
+            }
+            
+            if (!isPaused) {
+                document.getElementById('statusMsg').innerHTML = '<div class="status complete">✅ Processing complete!</div>';
+                downloadBtn.disabled = false;
+            }
+            
+            isProcessing = false;
+            processBtn.disabled = false;
+            pauseBtn.disabled = true;
+        }
+        
+        processBtn.addEventListener('click', processPackages);
+        
+        pauseBtn.addEventListener('click', () => {
+            isPaused = true;
+            pauseBtn.disabled = true;
+            processBtn.disabled = false;
+        });
+        
+        downloadBtn.addEventListener('click', () => {
+            const blob = new Blob([JSON.stringify(processedData, null, 2)], {
+                type: 'application/json'
+            });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'repos_updated.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+    </script>
+</body>
+</html>

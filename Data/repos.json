@@ -1,0 +1,1332 @@
+{
+  "tdqm": {
+    "module_home": "https://github.com/tqdm/tqdm",
+    "module_git": "https://github.com/tqdm/tqdm"
+  },
+  "srt": {
+    "module_home": "https://github.com/cdown/srt",
+    "module_git": "https://github.com/cdown/srt"
+  },
+  "vosk": {
+    "module_home": "https://github.com/alphacep/vosk-api",
+    "module_git": "https://github.com/alphacep/vosk-api"
+  },
+  "mpmath": {
+    "module_home": "http://mpmath.org/",
+    "module_git": "https://github.com/mpmath/mpmath.git"
+  },
+  "openlocationcode": {
+    "module_home": "https://github.com/google/open-location-code",
+    "module_git": "https://github.com/google/open-location-code"
+  },
+  "pure_eval": {
+    "module_home": "http://github.com/alexmojaki/pure_eval",
+    "module_git": "http://github.com/alexmojaki/pure_eval"
+  },
+  "fastjsonschema": {
+    "module_home": "https://github.com/horejsek/python-fastjsonschema",
+    "module_git": "https://github.com/horejsek/python-fastjsonschema"
+  },
+  "webcolors": {
+    "module_home": "https://github.com/ubernostrum/webcolors",
+    "module_git": "https://github.com/ubernostrum/webcolors"
+  },
+  "traitlets": {
+    "module_home": "https://github.com/ipython/traitlets",
+    "module_git": "https://github.com/ipython/traitlets"
+  },
+  "Send2Trash": {
+    "module_home": "https://github.com/arsenetar/send2trash",
+    "module_git": "https://github.com/arsenetar/send2trash"
+  },
+  "rfc3986-validator": {
+    "module_home": "https://github.com/naimetti/rfc3986-validator",
+    "module_git": "https://github.com/naimetti/rfc3986-validator"
+  },
+  "rfc3339-validator": {
+    "module_home": "https://github.com/naimetti/rfc3339-validator",
+    "module_git": "https://github.com/naimetti/rfc3339-validator"
+  },
+  "parso": {
+    "module_home": "https://github.com/davidhalter/parso",
+    "module_git": "https://github.com/davidhalter/parso"
+  },
+  "pandocfilters": {
+    "module_home": "http://github.com/jgm/pandocfilters",
+    "module_git": "http://github.com/jgm/pandocfilters"
+  },
+  "overrides": {
+    "module_home": "https://github.com/mkorpela/overrides",
+    "module_git": "https://github.com/mkorpela/overrides"
+  },
+  "nest-asyncio": {
+    "module_home": "https://github.com/erdewit/nest_asyncio",
+    "module_git": "https://github.com/erdewit/nest_asyncio"
+  },
+  "jsonpointer": {
+    "module_home": "https://github.com/stefankoegl/python-json-pointer",
+    "module_git": "https://github.com/stefankoegl/python-json-pointer"
+  },
+  "fqdn": {
+    "module_home": "https://github.com/ypcrts/fqdn",
+    "module_git": "https://github.com/ypcrts/fqdn"
+  },
+  "executing": {
+    "module_home": "https://github.com/alexmojaki/executing",
+    "module_git": "https://github.com/alexmojaki/executing"
+  },
+  "bleach": {
+    "module_home": "https://github.com/mozilla/bleach",
+    "module_git": "https://github.com/mozilla/bleach"
+  },
+  "asttokens": {
+    "module_home": "https://github.com/gristlabs/asttokens",
+    "module_git": "https://github.com/gristlabs/asttokens"
+  },
+  "stack-data": {
+    "module_home": "http://github.com/alexmojaki/stack_data",
+    "module_git": "http://github.com/alexmojaki/stack_data"
+  },
+  "referencing": {
+    "module_home": "https://github.com/python-jsonschema/referencing",
+    "module_git": "https://github.com/python-jsonschema/referencing"
+  },
+  "jedi": {
+    "module_home": "https://github.com/davidhalter/jedi",
+    "module_git": "https://github.com/davidhalter/jedi"
+  },
+  "arrow": {
+    "module_home": "https://github.com/arrow-py/arrow",
+    "module_git": "https://github.com/arrow-py/arrow"
+  },
+  "jupyter_client": {
+    "module_home": "https://github.com/jupyter/jupyter_client",
+    "module_git": "https://github.com/jupyter/jupyter_client"
+  },
+  "isoduration": {
+    "module_home": "https://github.com/bolsote/isoduration",
+    "module_git": "https://github.com/bolsote/isoduration"
+  },
+  "httpx": {
+    "module_home": "https://github.com/encode/httpx",
+    "module_git": "https://github.com/encode/httpx"
+  },
+  "argon2-cffi-bindings": {
+    "module_home": "https://github.com/hynek/argon2-cffi-bindings",
+    "module_git": "https://github.com/hynek/argon2-cffi-bindings"
+  },
+  "ipykernel": {
+    "module_home": "https://github.com/ipython/ipykernel",
+    "module_git": "https://github.com/ipython/ipykernel"
+  },
+  "nbclient": {
+    "module_home": "https://github.com/jupyter/nbclient",
+    "module_git": "https://github.com/jupyter/nbclient"
+  },
+  "jupyterlab_server": {
+    "module_home": "https://github.com/jupyterlab/jupyterlab_server",
+    "module_git": "https://github.com/jupyterlab/jupyterlab_server"
+  },
+  "jupyter-lsp": {
+    "module_home": "https://github.com/jupyter-lsp/jupyterlab-lsp",
+    "module_git": "https://github.com/jupyter-lsp/jupyterlab-lsp"
+  },
+  "pygame": {
+    "module_home": "https://www.pygame.org",
+    "module_git": "https://github.com/pygame/"
+  },
+  "pandas": {
+    "module_home": "https://pandas.pydata.org",
+    "module_git": "https://github.com/pandas-dev/pandas"
+  },
+  "llvmlite": {
+    "module_home": "http://llvmlite.readthedocs.io",
+    "module_git": "https://github.com/llvm/llvm-project.git",
+    "skip":true
+  },
+  "autocorrect": {
+    "module_home": "https://github.com/fsondej/autocorrect",
+    "module_git": "https://github.com/fsondej/autocorrect"
+  },
+  "pykml": {
+    "module_home": "http://pypi.python.org/pypi/pykml",
+    "module_git": "https://github.com/tylere/pykml"
+  },
+  "simplekml": {
+    "module_home": "http://readthedocs.org/projects/simplekml/",
+    "module_git": "https://github.com/eisoldt/simplekml"
+  },
+  "geographiclib": {
+    "module_home": "https://geographiclib.sourceforge.io/Python/2.0",
+    "module_git": "https://github.com/geographiclib/geographiclib-python",
+    "git": true
+  },
+  "SecretStorage": {
+    "module_home": "https://github.com/mitya57/secretstorage",
+    "module_git": "https://github.com/mitya57/secretstorage"
+  },
+  "pycodestyle": {
+    "module_home": "https://pycodestyle.pycqa.org/",
+    "module_git": "https://github.com/PyCQA/pycodestyle",
+    "git": true
+  },
+  "git-filter-repo": {
+    "module_home": "https://github.com/newren/git-filter-repo",
+    "module_git": "https://github.com/newren/git-filter-repo"
+  },
+  "babel": {
+    "module_home": "https://babel.pocoo.org/",
+    "module_git": "https://github.com/python-babel/babel",
+    "git": true
+  },
+  "ipython-genutils": {
+    "module_home": "http://ipython.org",
+    "module_git": "https://github.com/ipython/ipython_genutils",
+    "git": true
+  },
+  "sqlparse": {
+    "module_home": "https://github.com/andialbrecht/sqlparse",
+    "module_git": "https://github.com/andialbrecht/sqlparse"
+  },
+  "prettytable": {
+    "module_home": "https://github.com/prettytable/prettytable",
+    "module_git": "https://github.com/prettytable/prettytable"
+  },
+  "greenlet": {
+    "module_home": "https://greenlet.readthedocs.io/",
+    "module_git": "https://github.com/python-greenlet/greenlet",
+    "git": true
+  },
+  "SQLAlchemy": {
+    "module_home": "https://www.sqlalchemy.org",
+    "module_git": "https://github.com/sqlalchemy/sqlalchemy",
+    "git": true
+  },
+  "wheel": {
+    "module_home": "https://github.com/pypa/wheel",
+    "module_git": "https://github.com/pypa/wheel"
+  },
+  "rfc3986": {
+    "module_home": "http://rfc3986.readthedocs.io",
+    "module_git": "https://github.com/python-hyper/rfc3986",
+    "git": true
+  },
+  "psycopg2-binary": {
+    "module_home": "https://psycopg.org/",
+    "module_git": "https://github.com/psycopg/psycopg2",
+    "git": true
+  },
+  "nh3": {
+    "module_home": "https://github.com/messense/nh3",
+    "module_git": "https://github.com/messense/nh3"
+  },
+  "requests-toolbelt": {
+    "module_home": "https://toolbelt.readthedocs.io/",
+    "module_git": "https://github.com/requests/toolbelt",
+    "git": true
+  },
+  "id": {
+    "module_home": "https://github.com/di/id",
+    "module_git": "https://github.com/di/id"
+  },
+  "twine": {
+    "module_home": "https://github.com/pypa/twine/",
+    "module_git": "https://github.com/pypa/twine/"
+  },
+  "posthog": {
+    "module_home": "https://github.com/posthog/posthog-python",
+    "module_git": "https://github.com/posthog/posthog-python"
+  },
+  "jupysql": {
+    "module_home": "https://github.com/ploomber/jupysql",
+    "module_git": "https://github.com/ploomber/jupysql"
+  },
+  "python-magic": {
+    "module_home": "http://github.com/ahupp/python-magic",
+    "module_git": "http://github.com/ahupp/python-magic"
+  },
+  "anyio": {
+    "module_home": "https://github.com/agronholm/anyio",
+    "module_git": "https://github.com/agronholm/anyio"
+  },
+  "apsw": {
+    "module_home": "https://github.com/rogerbinns/apsw",
+    "module_git": "https://github.com/rogerbinns/apsw"
+  },
+  "async-lru": {
+    "module_home": "https://github.com/aio-libs/async-lru",
+    "module_git": "https://github.com/aio-libs/async-lru"
+  },
+  "Authlib": {
+    "module_home": "https://github.com/authlib/authlib",
+    "module_git": "https://github.com/authlib/authlib"
+  },
+  "Beaker": {
+    "module_home": "https://beaker.readthedocs.io/",
+    "module_git": "https://github.com/bbangert/beaker",
+    "git": true
+  },
+  "blivet": {
+    "module_home": "http://github.com/storaged-project/blivet",
+    "module_git": "http://github.com/storaged-project/blivet"
+  },
+  "botocore": {
+    "module_home": "https://github.com/boto/botocore",
+    "module_git": "https://github.com/boto/botocore"
+  },
+  "boto3": {
+    "module_home": "https://github.com/boto/boto3",
+    "module_git": "https://github.com/boto/boto3"
+  },
+  "certifi": {
+    "module_home": "https://github.com/certifi/python-certifi",
+    "module_git": "https://github.com/certifi/python-certifi"
+  },
+  "cffi": {
+    "module_home": "http://cffi.readthedocs.org",
+    "module_git": "https://github.com/python-cffi/cffi",
+    "git": true
+  },
+  "click": {
+    "module_home": "https://github.com/pallets/click/",
+    "module_git": "https://github.com/pallets/click/"
+  },
+  "cryptography": {
+    "module_home": "https://github.com/pyca/cryptography/",
+    "module_git": "https://github.com/pyca/cryptography/"
+  },
+  "Cython": {
+    "module_home": "https://cython.org/",
+    "module_git": "https://github.com/cython/cython",
+    "git": true
+  },
+  "dbus-python": {
+    "module_home": "https://gitlab.freedesktop.org/dbus/dbus-python/",
+    "module_git": "https://gitlab.freedesktop.org/dbus/dbus-python",
+    "git": true
+  },
+  "debugpy": {
+    "module_home": "https://aka.ms/debugpy",
+    "module_git": "https://github.com/microsoft/debugpy",
+    "git": true
+  },
+  "distlib": {
+    "module_home": "https://github.com/pypa/distlib",
+    "module_git": "https://github.com/pypa/distlib"
+  },
+  "file-magic": {
+    "module_home": "https://github.com/file/file",
+    "module_git": "https://github.com/file/file"
+  },
+  "filelock": {
+    "module_home": "https://github.com/tox-dev/py-filelock",
+    "module_git": "https://github.com/tox-dev/py-filelock"
+  },
+  "fonttools": {
+    "module_home": "http://github.com/fonttools/fonttools",
+    "module_git": "http://github.com/fonttools/fonttools"
+  },
+  "gallery_dl": {
+    "module_home": "https://github.com/mikf/gallery-dl",
+    "module_git": "https://github.com/mikf/gallery-dl"
+  },
+  "gitdb": {
+    "module_home": "https://github.com/gitpython-developers/gitdb",
+    "module_git": "https://github.com/gitpython-developers/gitdb"
+  },
+  "GitPython": {
+    "module_home": "https://github.com/gitpython-developers/GitPython",
+    "module_git": "https://github.com/gitpython-developers/GitPython"
+  },
+  "gssapi": {
+    "module_home": "https://github.com/pythongssapi/python-gssapi",
+    "module_git": "https://github.com/pythongssapi/python-gssapi"
+  },
+  "h11": {
+    "module_home": "https://github.com/python-hyper/h11",
+    "module_git": "https://github.com/python-hyper/h11"
+  },
+  "httpcore": {
+    "module_home": "https://github.com/encode/httpcore",
+    "module_git": "https://github.com/encode/httpcore"
+  },
+  "httplib2": {
+    "module_home": "https://github.com/httplib2/httplib2",
+    "module_git": "https://github.com/httplib2/httplib2"
+  },
+  "huggingface-hub": {
+    "module_home": "https://github.com/huggingface/huggingface_hub",
+    "module_git": "https://github.com/huggingface/huggingface_hub"
+  },
+  "humanize": {
+    "module_home": "https://github.com/python-humanize/humanize",
+    "module_git": "https://github.com/python-humanize/humanize"
+  },
+  "idna": {
+    "module_home": "https://github.com/kjd/idna",
+    "module_git": "https://github.com/kjd/idna"
+  },
+  "ifaddr": {
+    "module_home": "https://github.com/pydron/ifaddr",
+    "module_git": "https://github.com/pydron/ifaddr"
+  },
+  "ipython_pygments_lexers": {
+    "module_home": "https://github.com/ipython/ipython-pygments-lexers",
+    "module_git": "https://github.com/ipython/ipython-pygments-lexers"
+  },
+  "ipython": {
+    "module_home": "https://github.com/ipython/ipython",
+    "module_git": "https://github.com/ipython/ipython"
+  },
+  "jaraco.functools": {
+    "module_home": "https://github.com/jaraco/jaraco.functools",
+    "module_git": "https://github.com/jaraco/jaraco.functools"
+  },
+  "jeepney": {
+    "module_home": "https://gitlab.com/takluyver/jeepney",
+    "module_git": "https://gitlab.com/takluyver/jeepney"
+  },
+  "jsonschema": {
+    "module_home": "https://github.com/python-jsonschema/jsonschema",
+    "module_git": "https://github.com/python-jsonschema/jsonschema"
+  },
+  "jsonschema-specifications": {
+    "module_home": "https://github.com/python-jsonschema/jsonschema-specifications",
+    "module_git": "https://github.com/python-jsonschema/jsonschema-specifications"
+  },
+  "jupyter_core": {
+    "module_home": "https://github.com/jupyter/jupyter_core",
+    "module_git": "https://github.com/jupyter/jupyter_core"
+  },
+  "jupyter_server": {
+    "module_home": "https://github.com/jupyter-server/jupyter_server",
+    "module_git": "https://github.com/jupyter-server/jupyter_server"
+  },
+  "jupyterlab": {
+    "module_home": "https://github.com/jupyterlab/jupyterlab",
+    "module_git": "https://github.com/jupyterlab/jupyterlab"
+  },
+  "kerberos": {
+    "module_home": "https://github.com/apple/ccs-pykerberos",
+    "module_git": "https://github.com/apple/ccs-pykerberos"
+  },
+  "koji": {
+    "module_home": "http://pagure.io/koji/",
+    "module_git": "https://pagure.io/koji",
+    "git": true
+  },
+  "krb5": {
+    "module_home": "https://github.com/jborean93/pykrb5",
+    "module_git": "https://github.com/jborean93/pykrb5"
+  },
+  "libcomps": {
+    "module_home": "https://github.com/rpm-software-management",
+    "module_git": "https://github.com/rpm-software-management"
+  },
+  "lxml": {
+    "module_home": "https://lxml.de/",
+    "module_git": "https://github.com/lxml/lxml",
+    "git": true
+  },
+  "Mako": {
+    "module_home": "https://www.makotemplates.org/",
+    "module_git": "https://github.com/sqlalchemy/mako",
+    "git": true
+  },
+  "MarkupSafe": {
+    "module_home": "https://github.com/pallets/markupsafe/",
+    "module_git": "https://github.com/pallets/markupsafe/"
+  },
+  "matplotlib": {
+    "module_home": "https://github.com/matplotlib/matplotlib",
+    "module_git": "https://github.com/matplotlib/matplotlib"
+  },
+  "mistune": {
+    "module_home": "https://github.com/lepture/mistune",
+    "module_git": "https://github.com/lepture/mistune"
+  },
+  "munch": {
+    "module_home": "https://github.com/Infinidat/munch",
+    "module_git": "https://github.com/Infinidat/munch"
+  },
+  "mysql-connector-python": {
+    "module_home": "https://github.com/mysql/mysql-connector-python",
+    "module_git": "https://github.com/mysql/mysql-connector-python"
+  },
+  "networkx": {
+    "module_home": "https://github.com/networkx/networkx",
+    "module_git": "https://github.com/networkx/networkx"
+  },
+  "numba": {
+    "module_home": "https://numba.pydata.org",
+    "module_git": "https://github.com/numba/numba",
+    "git": true
+  },
+  "numpy": {
+    "module_home": "https://github.com/numpy/numpy",
+    "module_git": "https://github.com/numpy/numpy"
+  },
+  "OWSLib": {
+    "module_home": "https://owslib.readthedocs.io",
+    "module_git": "https://github.com/geopython/OWSLib",
+    "git": true
+  },
+  "packaging": {
+    "module_home": "https://github.com/pypa/packaging",
+    "module_git": "https://github.com/pypa/packaging"
+  },
+  "pid": {
+    "module_home": "https://github.com/trbs/pid/",
+    "module_git": "https://github.com/trbs/pid/"
+  },
+  "pillow": {
+    "module_home": "https://github.com/python-pillow/Pillow",
+    "module_git": "https://github.com/python-pillow/Pillow"
+  },
+  "pip": {
+    "module_home": "https://github.com/pypa/pip",
+    "module_git": "https://github.com/pypa/pip"
+  },
+  "platformdirs": {
+    "module_home": "https://github.com/tox-dev/platformdirs",
+    "module_git": "https://github.com/tox-dev/platformdirs"
+  },
+  "python-utils": {
+    "module_home": "https://github.com/WoLpH/python-utils",
+    "module_git": "https://github.com/WoLpH/python-utils"
+  },
+  "protobuf": {
+    "module_home": "https://developers.google.com/protocol-buffers/",
+    "module_git": "https://github.com/protocolbuffers/protobuf",
+    "git": true
+  },
+  "psutil": {
+    "module_home": "https://github.com/giampaolo/psutil",
+    "module_git": "https://github.com/giampaolo/psutil"
+  },
+  "pycairo": {
+    "module_home": "https://github.com/pygobject/pycairo",
+    "module_git": "https://github.com/pygobject/pycairo"
+  },
+  "pycparser": {
+    "module_home": "https://github.com/eliben/pycparser",
+    "module_git": "https://github.com/eliben/pycparser"
+  },
+  "pycurl": {
+    "module_home": "http://pycurl.io/",
+    "module_git": "https://github.com/pycurl/pycurl",
+    "git": true
+  },
+  "typing-inspection": {
+    "module_home": "https://github.com/pydantic/typing-inspection",
+    "module_git": "https://github.com/pydantic/typing-inspection"
+  },
+  "pydantic": {
+    "module_home": "https://github.com/pydantic/pydantic",
+    "module_git": "https://github.com/pydantic/pydantic"
+  },
+  "pydantic_core": {
+    "module_home": "https://github.com/pydantic/pydantic-core",
+    "module_git": "https://github.com/pydantic/pydantic-core"
+  },
+  "pygit2": {
+    "module_home": "https://github.com/libgit2/pygit2",
+    "module_git": "https://github.com/libgit2/pygit2"
+  },
+  "pykickstart": {
+    "module_home": "https://fedoraproject.org/wiki/pykickstart",
+    "module_git": "https://github.com/pykickstart/pykickstart",
+    "git": true
+  },
+  "pyOpenSSL": {
+    "module_home": "https://pyopenssl.org/",
+    "module_git": "https://github.com/pyca/pyopenssl",
+    "git": true
+  },
+  "pyproj": {
+    "module_home": "https://github.com/pyproj4/pyproj",
+    "module_git": "https://github.com/pyproj4/pyproj"
+  },
+  "PyQt5-Qt5": {
+    "module_home": "https://www.riverbankcomputing.com/software/pyqt/",
+    "module_git": "https://github.com/PyQt5/PyQt5",
+    "git": true
+  },
+  "PyQt5_sip": {
+    "module_home": "https://github.com/Python-SIP/sip",
+    "module_git": "https://github.com/Python-SIP/sip"
+  },
+  "PyQt6-Qt6": {
+    "module_home": "https://www.riverbankcomputing.com/software/pyqt/",
+    "module_git": "https://github.com/PyQt6/PyQt6",
+    "git": true
+  },
+  "PyQt6_sip": {
+    "module_home": "https://github.com/Python-SIP/sip",
+    "module_git": "https://github.com/Python-SIP/sip"
+  },
+  "PyQt6-WebEngine-Qt6": {
+    "module_home": "https://www.riverbankcomputing.com/software/pyqt/",
+    "module_git": "https://github.com/PyQt6/PyQtWebEngine",
+    "git": true
+  },
+  "pyroute2": {
+    "module_home": "https://github.com/svinota/pyroute2",
+    "module_git": "https://github.com/svinota/pyroute2"
+  },
+  "pytest": {
+    "module_home": "https://github.com/pytest-dev/pytest",
+    "module_git": "https://github.com/pytest-dev/pytest"
+  },
+  "python-dateutil": {
+    "module_home": "https://github.com/dateutil/dateutil",
+    "module_git": "https://github.com/dateutil/dateutil"
+  },
+  "python-gettext": {
+    "module_home": "https://github.com/hannosch/python-gettext",
+    "module_git": "https://github.com/hannosch/python-gettext"
+  },
+  "pyxdg": {
+    "module_home": "http://freedesktop.org/wiki/Software/pyxdg",
+    "module_git": "https://github.com/takluyver/pyxdg",
+    "git": true
+  },
+  "PyYAML": {
+    "module_home": "https://pyyaml.org/",
+    "module_git": "https://github.com/yaml/pyyaml",
+    "git": true
+  },
+  "pyzmq": {
+    "module_home": "https://github.com/zeromq/pyzmq",
+    "module_git": "https://github.com/zeromq/pyzmq"
+  },
+  "requests-kerberos": {
+    "module_home": "https://github.com/requests/requests-kerberos",
+    "module_git": "https://github.com/requests/requests-kerberos"
+  },
+  "rich": {
+    "module_home": "https://github.com/Textualize/rich",
+    "module_git": "https://github.com/Textualize/rich"
+  },
+  "rpds-py": {
+    "module_home": "https://github.com/crate-py/rpds",
+    "module_git": "https://github.com/crate-py/rpds"
+  },
+  "ruamel.yaml": {
+    "module_home": "https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/",
+    "module_git": "https://sourceforge.net/projects/ruamel-yaml",
+    "git": true
+  },
+  "ruff": {
+    "module_home": "https://docs.astral.sh/ruff",
+    "module_git": "https://github.com/astral-sh/ruff",
+    "git": true
+  },
+  "safetensors": {
+    "module_home": "https://github.com/huggingface/safetensors",
+    "module_git": "https://github.com/huggingface/safetensors"
+  },
+  "scipy": {
+    "module_home": "https://github.com/scipy/scipy",
+    "module_git": "https://github.com/scipy/scipy"
+  },
+  "sentry-sdk": {
+    "module_home": "https://github.com/getsentry/sentry-python",
+    "module_git": "https://github.com/getsentry/sentry-python"
+  },
+  "setuptools": {
+    "module_home": "https://github.com/pypa/setuptools",
+    "module_git": "https://github.com/pypa/setuptools"
+  },
+  "six": {
+    "module_home": "https://github.com/benjaminp/six",
+    "module_git": "https://github.com/benjaminp/six"
+  },
+  "smmap": {
+    "module_home": "https://github.com/gitpython-developers/smmap",
+    "module_git": "https://github.com/gitpython-developers/smmap"
+  },
+  "sympy": {
+    "module_home": "https://sympy.org",
+    "module_git": "https://github.com/sympy/sympy",
+    "git": true
+  },
+  "Tempita": {
+    "module_home": "https://github.com/TurboGears/tempita",
+    "module_git": "https://github.com/TurboGears/tempita"
+  },
+  "tokenizers": {
+    "module_home": "https://github.com/huggingface/tokenizers",
+    "module_git": "https://github.com/huggingface/tokenizers"
+  },
+  "tomlkit": {
+    "module_home": "https://github.com/sdispater/tomlkit",
+    "module_git": "https://github.com/sdispater/tomlkit"
+  },
+  "nvidia-cusparselt-cu12": {
+    "module_home": "https://developer.nvidia.com/cusparselt",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "triton": {
+    "module_home": "https://github.com/triton-lang/triton/",
+    "module_git": "https://github.com/triton-lang/triton/"
+  },
+  "nvidia-nvtx-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/NVTX",
+    "git": true
+  },
+  "nvidia-nvjitlink-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/nvjitlink",
+    "git": true
+  },
+  "nvidia-nccl-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/nccl",
+    "git": true
+  },
+  "nvidia-curand-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/curand",
+    "git": true
+  },
+  "nvidia-cufile-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/cufile",
+    "git": true
+  },
+  "nvidia-cuda-runtime-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/cuda-samples",
+    "git": true
+  },
+  "nvidia-cuda-nvrtc-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/cuda-samples",
+    "git": true
+  },
+  "nvidia-cuda-cupti-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/cuda-samples",
+    "git": true
+  },
+  "nvidia-cublas-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "nvidia-cusparse-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "nvidia-cufft-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "nvidia-cudnn-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "nvidia-cusolver-cu12": {
+    "module_home": "https://developer.nvidia.com/cuda-zone",
+    "module_git": "https://github.com/NVIDIA/CUDALibrarySamples",
+    "git": true
+  },
+  "torch": {
+    "module_home": "https://pytorch.org/",
+    "module_git": "https://github.com/pytorch/pytorch",
+    "git": true
+  },
+  "tornado": {
+    "module_home": "http://www.tornadoweb.org/",
+    "module_git": "https://github.com/tornadoweb/tornado",
+    "git": true
+  },
+  "transformers": {
+    "module_home": "https://github.com/huggingface/transformers",
+    "module_git": "https://github.com/huggingface/transformers"
+  },
+  "trove-classifiers": {
+    "module_home": "https://github.com/pypa/trove-classifiers",
+    "module_git": "https://github.com/pypa/trove-classifiers"
+  },
+  "tzdata": {
+    "module_home": "https://github.com/python/tzdata",
+    "module_git": "https://github.com/python/tzdata"
+  },
+  "uv": {
+    "module_home": "https://pypi.org/project/uv/",
+    "module_git": "https://github.com/astral-sh/uv",
+    "git": true
+  },
+  "virtualenv": {
+    "module_home": "https://github.com/pypa/virtualenv",
+    "module_git": "https://github.com/pypa/virtualenv"
+  },
+  "websocket-client": {
+    "module_home": "https://github.com/websocket-client/websocket-client.git",
+    "module_git": "https://github.com/websocket-client/websocket-client.git"
+  },
+  "xkbregistry": {
+    "module_home": "https://github.com/sde1000/python-xkbregistry",
+    "module_git": "https://github.com/sde1000/python-xkbregistry"
+  },
+  "bashlex": {
+    "module_home": "https://github.com/idank/bashlex.git",
+    "module_git": "https://github.com/idank/bashlex.git"
+  },
+  "reportlab": {
+    "module_home": "https://www.reportlab.com/",
+    "module_git": "https://github.com/MrBitBucket/reportlab-mirror",
+    "git": true
+  },
+  "sgp4": {
+    "module_home": "https://github.com/brandon-rhodes/python-sgp4",
+    "module_git": "https://github.com/brandon-rhodes/python-sgp4"
+  },
+  "jplephem": {
+    "module_home": "https://github.com/brandon-rhodes/python-jplephem/",
+    "module_git": "https://github.com/brandon-rhodes/python-jplephem/"
+  },
+  "skyfield": {
+    "module_home": "http://github.com/brandon-rhodes/python-skyfield/",
+    "module_git": "http://github.com/brandon-rhodes/python-skyfield/"
+  },
+  "geomag": {
+    "module_home": "http://geomag.googlecode.com/",
+    "module_git": "https://github.com/cmweiss/geomag",
+    "git": true
+  },
+  "xarray": {
+    "module_home": "https://github.com/pydata/xarray",
+    "module_git": "https://github.com/pydata/xarray"
+  },
+  "wmm2020": {
+    "module_home": "https://github.com/space-physics/wmm2020",
+    "module_git": "https://github.com/space-physics/wmm2020"
+  },
+  "pyinstrument": {
+    "module_home": "https://github.com/joerick/pyinstrument",
+    "module_git": "https://github.com/joerick/pyinstrument"
+  },
+  "memory-profiler": {
+    "module_home": "https://github.com/pythonprofilers/memory_profiler",
+    "module_git": "https://github.com/pythonprofilers/memory_profiler"
+  },
+  "Pygments": {
+    "module_home": "https://github.com/pygments/pygments",
+    "module_git": "https://github.com/pygments/pygments"
+  },
+  "textual": {
+    "module_home": "https://github.com/Textualize/textual",
+    "module_git": "https://github.com/Textualize/textual"
+  },
+  "memray": {
+    "module_home": "https://github.com/bloomberg/memray",
+    "module_git": "https://github.com/bloomberg/memray"
+  },
+  "PyGObject": {
+    "module_home": "https://gnome.pages.gitlab.gnome.org/pygobject",
+    "module_git": "https://gitlab.gnome.org/GNOME/pygobject",
+    "git": true
+  },
+  "systemd-python": {
+    "module_home": "https://github.com/systemd/python-systemd",
+    "module_git": "https://github.com/systemd/python-systemd"
+  },
+  "pyparted": {
+    "module_home": "https://github.com/dcantrell/pyparted/",
+    "module_git": "https://github.com/dcantrell/pyparted/"
+  },
+  "zstandard": {
+    "module_home": "https://github.com/indygreg/python-zstandard",
+    "module_git": "https://github.com/indygreg/python-zstandard"
+  },
+  "ruamel.yaml.clib": {
+    "module_home": "https://sourceforge.net/p/ruamel-yaml-clib/code/ci/default/tree/",
+    "module_git": "https://sourceforge.net/projects/ruamel-yaml-clib",
+    "git": true
+  },
+  "Brlapi": {
+    "module_home": "https://brltty.app/",
+    "module_git": "https://github.com/brltty/brltty",
+    "git": true
+  },
+  "html5-parser": {
+    "module_home": "https://html5-parser.readthedocs.io",
+    "module_git": "https://github.com/kovidgoyal/html5-parser",
+    "git": true
+  },
+  "perf": {
+    "module_home": "http://perf.wiki.kernel.org",
+    "module_git": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git",
+    "git": true
+  },
+  "psycopg2": {
+    "module_home": "https://psycopg.org/",
+    "module_git": "https://github.com/psycopg/psycopg2",
+    "git": true
+  },
+  "numexpr": {
+    "module_home": "https://github.com/pydata/numexpr",
+    "module_git": "https://github.com/pydata/numexpr"
+  },
+  "pycups": {
+    "module_home": "https://github.com/OpenPrinting/pycups",
+    "module_git": "https://github.com/OpenPrinting/pycups"
+  },
+  "gpg": {
+    "module_home": "https://www.gnupg.org",
+    "module_git": "https://github.com/gpg/gpgme",
+    "git": true
+  },
+  "pwquality": {
+    "module_home": "http://fedorahosted.org/libpwquality",
+    "module_git": "https://github.com/libpwquality/libpwquality",
+    "git": true
+  },
+  "GDAL": {
+    "module_home": "http://www.gdal.org",
+    "module_git": "https://github.com/OSGeo/gdal",
+    "git": true
+  },
+  "CCColUtils": {
+    "module_home": "https://pagure.io/cccolutils",
+    "module_git": "https://pagure.io/cccolutils",
+    "git": true
+  },
+  "Brotli": {
+    "module_home": "https://github.com/google/brotli",
+    "module_git": "https://github.com/google/brotli"
+  },
+  "pycrypto": {
+    "module_home": "http://www.pycrypto.org/",
+    "module_git": "https://github.com/dlitz/pycrypto",
+    "git": true
+  },
+  "zeroconf": {
+    "module_home": "https://github.com/python-zeroconf/python-zeroconf",
+    "module_git": "https://github.com/python-zeroconf/python-zeroconf"
+  },
+  "netifaces": {
+    "module_home": "https://github.com/al45tair/netifaces",
+    "module_git": "https://github.com/al45tair/netifaces"
+  },
+  "pychm": {
+    "module_home": "https://github.com/dottedmag/pychm",
+    "module_git": "https://github.com/dottedmag/pychm"
+  },
+  "simpleaudio": {
+    "module_home": "https://github.com/hamiltron/py-simple-audio",
+    "module_git": "https://github.com/hamiltron/py-simple-audio"
+  },
+  "xxhash": {
+    "module_home": "https://github.com/ifduyue/python-xxhash",
+    "module_git": "https://github.com/ifduyue/python-xxhash"
+  },
+  "SciPy": {
+    "module_home": "https://scipy.org/",
+    "module_git": "https://github.com/scipy/scipy",
+    "git": true
+  },
+  "QScintilla": {
+    "module_home": "https://www.riverbankcomputing.com/software/qscintilla/",
+    "module_git": "https://github.com/QScintilla/QScintilla",
+    "git": true
+  },
+  "opencv": {
+    "module_home": "https://github.com/opencv/opencv",
+    "module_git": "https://github.com/opencv/opencv"
+  },
+  "rpm": {
+    "module_home": "http://rpm.org",
+    "module_git": "https://github.com/rpm-software-management/rpm",
+    "git": true
+  },
+  "regex": {
+    "module_home": "https://github.com/mrabarnett/mrab-regex",
+    "module_git": "https://github.com/mrabarnett/mrab-regex"
+  },
+  "setools": {
+    "module_home": "https://github.com/SELinuxProject/setools",
+    "module_git": "https://github.com/SELinuxProject/setools"
+  },
+  "rapidfuzz": {
+    "module_home": "https://github.com/maxbachmann/RapidFuzz",
+    "module_git": "https://github.com/maxbachmann/RapidFuzz"
+  },
+  "PyQtWebEngine": {
+    "module_home": "https://www.riverbankcomputing.com/software/pyqtwebengine/",
+    "module_git": "https://github.com/PyQt5/PyQtWebEngine",
+    "git": true
+  },
+  "mercurial": {
+    "module_home": "https://mercurial-scm.org/",
+    "module_git": "https://www.mercurial-scm.org/repo/hg",
+    "git": true
+  },
+  "distro": {
+    "module_home": "https://github.com/python-distro/distro",
+    "module_git": "https://github.com/python-distro/distro"
+  },
+  "chardet": {
+    "module_home": "https://github.com/chardet/chardet",
+    "module_git": "https://github.com/chardet/chardet"
+  },
+  "pyenchant": {
+    "module_home": "https://pyenchant.github.io/pyenchant/",
+    "module_git": "https://github.com/pyenchant/pyenchant",
+    "git": true
+  },
+  "defusedxml": {
+    "module_home": "https://github.com/tiran/defusedxml",
+    "module_git": "https://github.com/tiran/defusedxml"
+  },
+  "pyudev": {
+    "module_home": "http://github.com/pyudev/pyudev",
+    "module_git": "http://github.com/pyudev/pyudev"
+  },
+  "fedora-third-party": {
+    "module_home": "https://pagure.io/fedora-third-party",
+    "module_git": "https://pagure.io/fedora-third-party",
+    "git": true
+  },
+  "charset-normalizer": {
+    "module_home": "https://github.com/Ousret/charset_normalizer",
+    "module_git": "https://github.com/Ousret/charset_normalizer"
+  },
+  "jmespath": {
+    "module_home": "https://github.com/jmespath/jmespath.py",
+    "module_git": "https://github.com/jmespath/jmespath.py"
+  },
+  "templated-dictionary": {
+    "module_home": "https://github.com/xsuchy/templated-dictionary",
+    "module_git": "https://github.com/xsuchy/templated-dictionary"
+  },
+  "tasklib": {
+    "module_home": "https://github.com/GothenburgBitFactory/tasklib",
+    "module_git": "https://github.com/GothenburgBitFactory/tasklib"
+  },
+  "email_validator": {
+    "module_home": "https://github.com/JoshData/python-email-validator",
+    "module_git": "https://github.com/JoshData/python-email-validator"
+  },
+  "odfpy": {
+    "module_home": "https://github.com/eea/odfpy",
+    "module_git": "https://github.com/eea/odfpy"
+  },
+  "progressbar2": {
+    "module_home": "https://github.com/WoLpH/python-progressbar",
+    "module_git": "https://github.com/WoLpH/python-progressbar"
+  },
+  "fros": {
+    "module_home": "https://github.com/mozeq/fros",
+    "module_git": "https://github.com/mozeq/fros"
+  },
+  "python-linux-procfs": {
+    "module_home": "http://userweb.kernel.org/python-linux-procfs",
+    "module_git": "https://git.kernel.org/pub/scm/libs/python/python-linux-procfs/python-linux-procfs.git",
+    "git": true
+  },
+  "construct": {
+    "module_home": "http://construct.readthedocs.org",
+    "module_git": "https://github.com/construct/construct",
+    "git": true
+  },
+  "dasbus": {
+    "module_home": "https://github.com/rhinstaller/dasbus",
+    "module_git": "https://github.com/rhinstaller/dasbus"
+  },
+  "simpleline": {
+    "module_home": "https://github.com/rhinstaller/python-simpleline",
+    "module_git": "https://github.com/rhinstaller/python-simpleline"
+  },
+  "annotated-types": {
+    "module_home": "https://github.com/annotated-types/annotated-types",
+    "module_git": "https://github.com/annotated-types/annotated-types"
+  },
+  "appdirs": {
+    "module_home": "http://github.com/ActiveState/appdirs",
+    "module_git": "http://github.com/ActiveState/appdirs"
+  },
+  "fs": {
+    "module_home": "https://github.com/PyFilesystem/pyfilesystem2",
+    "module_git": "https://github.com/PyFilesystem/pyfilesystem2"
+  },
+  "backoff": {
+    "module_home": "https://github.com/litl/backoff",
+    "module_git": "https://github.com/litl/backoff"
+  },
+  "css-parser": {
+    "module_home": "https://github.com/ebook-utils/css-parser",
+    "module_git": "https://github.com/ebook-utils/css-parser"
+  },
+  "cycler": {
+    "module_home": "https://github.com/matplotlib/cycler",
+    "module_git": "https://github.com/matplotlib/cycler"
+  },
+  "decorator": {
+    "module_home": "https://github.com/micheles/decorator",
+    "module_git": "https://github.com/micheles/decorator"
+  },
+  "html2text": {
+    "module_home": "https://github.com/Alir3z4/html2text/",
+    "module_git": "https://github.com/Alir3z4/html2text/"
+  },
+  "iso639": {
+    "module_home": "https://github.com/janpipek/iso639-python",
+    "module_git": "https://github.com/janpipek/iso639-python"
+  },
+  "nftables": {
+    "module_home": "https://netfilter.org/projects/nftables/index.html",
+    "module_git": "https://git.netfilter.org/nftables",
+    "git": true
+  },
+  "olefile": {
+    "module_home": "https://www.decalage.info/python/olefileio",
+    "module_git": "https://github.com/decalage2/olefile",
+    "git": true
+  },
+  "python-pam": {
+    "module_home": "https://github.com/FirefighterBlu3/python-pam",
+    "module_git": "https://github.com/FirefighterBlu3/python-pam"
+  },
+  "ply": {
+    "module_home": "http://www.dabeaz.com/ply/",
+    "module_git": "https://github.com/dabeaz/ply",
+    "git": true
+  },
+  "python-augeas": {
+    "module_home": "http://augeas.net/",
+    "module_git": "https://github.com/hercules-team/python-augeas",
+    "git": true
+  },
+  "ptyprocess": {
+    "module_home": "https://github.com/pexpect/ptyprocess",
+    "module_git": "https://github.com/pexpect/ptyprocess"
+  },
+  "pexpect": {
+    "module_home": "https://pexpect.readthedocs.io/",
+    "module_git": "https://github.com/pexpect/pexpect",
+    "git": true
+  },
+  "PySocks": {
+    "module_home": "https://github.com/Anorov/PySocks",
+    "module_git": "https://github.com/Anorov/PySocks"
+  },
+  "urllib3": {
+    "module_home": "https://urllib3.readthedocs.io/",
+    "module_git": "https://github.com/urllib3/urllib3",
+    "git": true
+  },
+  "python-meh": {
+    "module_home": "https://github.com/rhinstaller/python-meh",
+    "module_git": "https://github.com/rhinstaller/python-meh"
+  },
+  "openidc-client": {
+    "module_home": "https://github.com/puiterwijk/python-openidc-client",
+    "module_git": "https://github.com/puiterwijk/python-openidc-client"
+  },
+  "python-bugzilla": {
+    "module_home": "https://github.com/python-bugzilla/python-bugzilla",
+    "module_git": "https://github.com/python-bugzilla/python-bugzilla"
+  },
+  "pooch": {
+    "module_home": "https://github.com/fatiando/pooch",
+    "module_git": "https://github.com/fatiando/pooch"
+  },
+  "requests-ftp": {
+    "module_home": "http://github.com/Lukasa/requests-ftp",
+    "module_git": "http://github.com/Lukasa/requests-ftp"
+  },
+  "requests-gssapi": {
+    "module_home": "https://github.com/pythongssapi/requests-gssapi",
+    "module_git": "https://github.com/pythongssapi/requests-gssapi"
+  },
+  "rpmautospec-core": {
+    "module_home": "https://github.com/fedora-infra/rpmautospec-core",
+    "module_git": "https://github.com/fedora-infra/rpmautospec-core"
+  },
+  "sgmllib3k": {
+    "module_home": "http://hg.hardcoded.net/sgmllib",
+    "module_git": "https://github.com/hsoft/sgmllib3k",
+    "git": true
+  },
+  "feedparser": {
+    "module_home": "https://github.com/kurtmckee/feedparser",
+    "module_git": "https://github.com/kurtmckee/feedparser"
+  },
+  "Paste": {
+    "module_home": "https://pythonpaste.readthedocs.io/",
+    "module_git": "https://github.com/cdent/paste",
+    "git": true
+  },
+  "wcwidth": {
+    "module_home": "https://github.com/jquast/wcwidth",
+    "module_git": "https://github.com/jquast/wcwidth"
+  },
+  "urwid": {
+    "module_home": "https://urwid.org/",
+    "module_git": "https://github.com/urwid/urwid",
+    "git": true
+  },
+  "webencodings": {
+    "module_home": "https://github.com/SimonSapin/python-webencodings",
+    "module_git": "https://github.com/SimonSapin/python-webencodings"
+  },
+  "html5lib": {
+    "module_home": "https://github.com/html5lib/html5lib-python",
+    "module_git": "https://github.com/html5lib/html5lib-python"
+  },
+  "mechanize": {
+    "module_home": "https://github.com/python-mechanize/mechanize",
+    "module_git": "https://github.com/python-mechanize/mechanize"
+  },
+  "blivet-gui": {
+    "module_home": "http://github.com/storaged-project/blivet-gui",
+    "module_git": "http://github.com/storaged-project/blivet-gui"
+  },
+  "openshot-qt": {
+    "module_home": "http://www.openshot.org/",
+    "module_git": "https://github.com/OpenShot/openshot-qt",
+    "git": true
+  },
+  "rednotebook": {
+    "module_home": "https://rednotebook.app",
+    "module_git": "https://github.com/jendrikseipp/rednotebook",
+    "git": true
+  },
+  "pyinotify": {
+    "module_home": "http://github.com/seb-m/pyinotify",
+    "module_git": "http://github.com/seb-m/pyinotify"
+  },
+  "straight.plugin": {
+    "module_home": "https://github.com/ironfroggy/straight.plugin",
+    "module_git": "https://github.com/ironfroggy/straight.plugin"
+  },
+  "urlgrabber": {
+    "module_home": "http://urlgrabber.baseurl.org/",
+    "module_git": "https://github.com/rpm-software-management/urlgrabber",
+    "git": true
+  },
+  "fedora-review": {
+    "module_home": "https://pagure.io/FedoraReview/",
+    "module_git": "https://pagure.io/FedoraReview",
+    "git": true
+  },
+  "vit": {
+    "module_home": "https://github.com/vit-project/vit",
+    "module_git": "https://github.com/vit-project/vit"
+  },
+  "fedrq": {
+    "module_home": "https://git.sr.ht/~gotmax23/fedrq",
+    "module_git": "https://git.sr.ht/~gotmax23/fedrq",
+    "git": true
+  },
+  "Jinja2": {
+    "module_home": "https://github.com/pallets/jinja/",
+    "module_git": "https://github.com/pallets/jinja/"
+  },
+  "pytz": {
+    "module_home": "http://pythonhosted.org/pytz",
+    "module_git": "https://github.com/stub42/pytz",
+    "git": true
+  },
+  "lxml_html_clean": {
+    "module_home": "https://github.com/fedora-python/lxml_html_clean/",
+    "module_git": "https://github.com/fedora-python/lxml_html_clean/"
+  },
+  "argcomplete": {
+    "module_home": "https://github.com/kislyuk/argcomplete",
+    "module_git": "https://github.com/kislyuk/argcomplete"
+  },
+  "productmd": {
+    "module_home": "https://github.com/release-engineering/productmd",
+    "module_git": "https://github.com/release-engineering/productmd"
+  },
+  "jaraco.classes": {
+    "module_home": "https://github.com/jaraco/jaraco.classes",
+    "module_git": "https://github.com/jaraco/jaraco.classes"
+  },
+  "pluggy": {
+    "module_home": "https://github.com/pytest-dev/pluggy",
+    "module_git": "https://github.com/pytest-dev/pluggy"
+  },
+  "jaraco.context": {
+    "module_home": "https://github.com/jaraco/jaraco.context",
+    "module_git": "https://github.com/jaraco/jaraco.context"
+  },
+  "keyring": {
+    "module_home": "https://github.com/jaraco/keyring",
+    "module_git": "https://github.com/jaraco/keyring"
+  },
+  "pathspec": {
+    "module_home": "https://github.com/cpburnz/python-pathspec",
+    "module_git": "https://github.com/cpburnz/python-pathspec"
+  },
+  "hatchling": {
+    "module_home": "https://github.com/pypa/hatch/tree/master/backend",
+    "module_git": "https://github.com/pypa/hatch/tree/master/backend"
+  },
+  "userpath": {
+    "module_home": "https://github.com/ofek/userpath",
+    "module_git": "https://github.com/ofek/userpath"
+  },
+  "shellingham": {
+    "module_home": "https://github.com/sarugaku/shellingham",
+    "module_git": "https://github.com/sarugaku/shellingham"
+  },
+  "hyperlink": {
+    "module_home": "https://github.com/python-hyper/hyperlink",
+    "module_git": "https://github.com/python-hyper/hyperlink"
+  },
+  "hatch": {
+    "module_home": "https://github.com/pypa/hatch",
+    "module_git": "https://github.com/pypa/hatch"
+  },
+  "binwalk": {
+    "module_home": "https://github.com/ReFirmLabs/binwalk",
+    "module_git": "https://github.com/ReFirmLabs/binwalk"
+  },
+  "sos": {
+    "module_home": "https://github.com/sosreport/sos",
+    "module_git": "https://github.com/sosreport/sos"
+  },
+  "bodhi-client": {
+    "module_home": "https://bodhi.fedoraproject.org/",
+    "module_git": "https://github.com/fedora-infra/bodhi",
+    "git": true
+  },
+  "meson": {
+    "module_home": "https://mesonbuild.com",
+    "module_git": "https://github.com/mesonbuild/meson",
+    "git": true
+  },
+  "osc": {
+    "module_home": "http://en.opensuse.org/openSUSE:OSC",
+    "module_git": "https://github.com/openSUSE/osc",
+    "git": true
+  },
+  "requests": {
+    "module_home": "https://requests.readthedocs.io",
+    "module_git": "https://github.com/psf/requests",
+    "git": true
+  },
+  "click-plugins": {
+    "module_home": "https://github.com/click-contrib/click-plugins",
+    "module_git": "https://github.com/click-contrib/click-plugins"
+  },
+  "langtable": {
+    "module_home": "https://github.com/mike-fabian/langtable",
+    "module_git": "https://github.com/mike-fabian/langtable"
+  },
+  "s3transfer": {
+    "module_home": "https://github.com/boto/s3transfer",
+    "module_git": "https://github.com/boto/s3transfer"
+  }
+}

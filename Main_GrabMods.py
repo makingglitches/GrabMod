@@ -45,6 +45,8 @@ for dist in importlib.metadata.distributions():
         if repo_data[safe_name]["module_git"] is None:
             # Skipping unresolved repo
             continue
+        elif 'skip' in repo_data[safe_name]:
+            continue
         else:
             repo_url = repo_data[safe_name]["module_git"]
             repo_path = os.path.join(BACKUP_DIR, safe_name)
